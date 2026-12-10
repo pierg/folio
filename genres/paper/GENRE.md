@@ -65,7 +65,7 @@ A version, `versions/<name>/`, holds `main.tex` and `paper.pdf` exactly as `foli
 
 ## Building
 
-Writing a paper needs no LaTeX. Edit `main.tex` and save it with `folio save`; do not compile it, and never commit what LaTeX writes (`.aux`, `.log`, `main.pdf` and the rest). Where the library is served, `folio serve` builds the paper when its PDF link is followed and the source changed since the last build, and shows the compile error instead of an older PDF when it does not compile. `folio paper build` builds it by hand, into `.folio/build/`, which git ignores; `folio paper freeze` builds the version it keeps, so a freeze runs where LaTeX is.
+Writing a paper needs no LaTeX. Edit `main.tex` and save it with `folio save`, and never commit what LaTeX writes (`.aux`, `.log`, `main.pdf` and the rest). Where the library is served, `folio serve` builds the paper when its PDF link is followed and the source changed since the last build, and shows the compile error instead of an older PDF when it does not compile. `folio paper build <slug>` builds it by hand in seconds, into `.folio/build/`, which git ignores: run it in the checkout and on the branch that holds `main.tex`, with no gate first; `folio paper freeze` builds the version it keeps, so a freeze runs where LaTeX is.
 
 ## What the reader gets
 

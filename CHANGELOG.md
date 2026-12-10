@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.2 (2026-12-10)
+
+- Building a paper is a plain typeset. The publish skill runs `folio paper build <slug>` in the checkout and on the branch that hold `main.tex`, with no gate first and no new branch or worktree; the gate still runs before an export or a freeze. The paper genre no longer tells a writer not to compile.
+
 ## 0.8.1 (2026-11-25)
 
 - The paper genre says how a paper is built: a writer edits and saves `main.tex` and never compiles it or commits LaTeX's output; `folio serve` builds it when its PDF link is followed. Its card names `\fcite` of an id a view owns, as 0.8.0 allows.
